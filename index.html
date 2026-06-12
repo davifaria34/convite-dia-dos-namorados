@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convocação Oficial · Diovanna 💘</title>
+<meta name="description" content="Você foi convocada para a noite mais especial do ano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#120a10;
+  --bg-card:#1a0f16;
+  --pink:#ff3d8f;
+  --pink-soft:#ff8fbe;
+  --gold:#ffd166;
+  --red:#e8334f;
+  --cream:#f6e7ee;
+  --muted:#c9a3b4;
+  --field:#16241a;
+  --field-line:#3a5c40;
+  --field-text:#8fc79b;
+  --border:#3d2230;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  color:var(--cream);
+  font-family:'Archivo',sans-serif;
+  overflow-x:hidden;
+  line-height:1.6;
+}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px;}
+.eyebrow{
+  font-size:11px;letter-spacing:3px;color:var(--pink-soft);
+  text-transform:uppercase;font-weight:500;
+}
+.display{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.5px;}
+
+/* ---------- TOPO ---------- */
+header{padding:26px 0 0;}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.badge-top{
+  border:1.5px solid var(--gold);color:var(--gold);
+  font-size:11px;letter-spacing:2px;padding:8px 16px;border-radius:999px;
+  font-weight:700;text-transform:uppercase;
+}
+
+/* ---------- HERO ---------- */
+.hero{padding:34px 0 50px;}
+.hero .eyebrow{margin-bottom:18px;}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center;}
+.placar{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(96px,24vw,210px);
+  line-height:.95;color:var(--pink);
+  display:flex;align-items:center;gap:.12em;
+  text-shadow:0 0 8px rgba(255,61,143,.9),0 0 28px rgba(255,61,143,.55),0 0 70px rgba(255,61,143,.35);
+  animation:neonFlicker 4.5s infinite;
+}
+.placar .sep{display:flex;flex-direction:column;gap:.22em;}
+.placar .heart{
+  width:26px;height:24px;
+  background:var(--gold);
+  clip-path:path('M13 23 C-5 11, 2 -4, 13 5 C24 -4, 31 11, 13 23 Z');
+  transform:scale(1);
+  animation:heartPulse 1.1s ease-in-out infinite;
+  filter:drop-shadow(0 0 6px rgba(255,209,102,.9));
+}
+.placar .heart:last-child{animation-delay:.55s;}
+@keyframes heartPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.28);}}
+@keyframes neonFlicker{
+  0%,93%,95.5%,100%{opacity:1;}
+  94%{opacity:.78;}
+  95%{opacity:.92;}
+}
+h1{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(40px,8vw,72px);
+  line-height:1.02;text-transform:uppercase;
+  color:var(--cream);margin:26px 0 18px;
+}
+h1 .grifo{color:var(--pink);text-shadow:0 0 18px rgba(255,61,143,.6);}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:520px;}
+.hero p.lead strong{color:var(--cream);font-weight:700;}
+.cta-row{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;align-items:center;}
+.btn{
+  font-family:'Anton',sans-serif;letter-spacing:1.5px;text-transform:uppercase;
+  font-size:16px;padding:16px 28px;border-radius:6px;cursor:pointer;
+  text-decoration:none;display:inline-flex;align-items:center;gap:10px;
+  transition:transform .15s ease,box-shadow .2s ease;
+  border:none;
+}
+.btn:active{transform:scale(.97);}
+.btn-primary{
+  background:var(--red);color:#fff;
+  border-left:6px solid var(--gold);
+  box-shadow:0 0 22px rgba(232,51,79,.45);
+}
+.btn-primary:hover{box-shadow:0 0 38px rgba(232,51,79,.75);transform:translateY(-2px);}
+.btn-ghost{
+  background:transparent;color:var(--pink);
+  border:2px solid var(--pink);
+  box-shadow:0 0 14px rgba(255,61,143,.25) inset,0 0 14px rgba(255,61,143,.2);
+}
+.btn-ghost:hover{background:rgba(255,61,143,.08);}
+.novo-tag{
+  position:relative;
+}
+.novo-tag::after{
+  content:'HOJE';position:absolute;top:-12px;right:-10px;
+  background:var(--gold);color:#3a2800;font-size:10px;letter-spacing:1px;
+  padding:3px 8px;border-radius:3px;font-family:'Archivo',sans-serif;font-weight:700;
+}
+
+/* ---------- CAMPINHO ---------- */
+.pitch-card{
+  background:var(--field);
+  border:1px solid var(--field-line);
+  border-radius:14px;padding:22px 16px 18px;
+  box-shadow:0 0 30px rgba(143,199,155,.07);
+  max-width:420px;margin:0 auto;width:100%;
+}
+.pitch-card .label{
+  text-align:center;font-size:11px;letter-spacing:2.5px;color:var(--field-text);
+  text-transform:uppercase;font-weight:700;margin-bottom:16px;
+}
+.pitch{
+  position:relative;border:1.5px solid var(--field-line);border-radius:8px;
+  background:repeating-linear-gradient(180deg,#16241a 0 36px,#1a2b1f 36px 72px);
+  padding:26px 14px;min-height:330px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:26px;
+}
+.pitch::before{
+  content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;background:var(--field-line);
+}
+.pitch::after{
+  content:'';position:absolute;left:50%;top:50%;width:84px;height:84px;
+  border:1.5px solid var(--field-line);border-radius:50%;transform:translate(-50%,-50%);
+}
+.linha{display:flex;justify-content:center;gap:54px;position:relative;z-index:2;}
+.jogador{text-align:center;}
+.camisa{
+  width:46px;height:46px;border-radius:50%;
+  background:var(--bg);border:2.5px solid var(--gold);
+  color:var(--gold);font-family:'Anton',sans-serif;font-size:19px;
+  display:flex;align-items:center;justify-content:center;margin:0 auto 6px;
+  box-shadow:0 0 14px rgba(255,209,102,.45);
+}
+.jogador .nome{font-size:12px;font-weight:700;color:var(--pink-soft);letter-spacing:.5px;}
+.jogador .pos{font-size:10px;color:var(--field-text);letter-spacing:1px;text-transform:uppercase;}
+.banco{
+  display:flex;justify-content:space-around;margin-top:16px;
+  border-top:1px dashed var(--field-line);padding-top:14px;
+}
+.banco div{text-align:center;font-size:10.5px;color:var(--field-text);letter-spacing:.5px;}
+.banco .ic{font-size:18px;display:block;margin-bottom:3px;}
+
+@media(min-width:880px){
+  .hero-grid{grid-template-columns:1.2fr .8fr;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">Copa do Amor · 2023 — para sempre</span>
+    <span class="badge-top">12 · 06 · 2026</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="placar" aria-label="19 horas e 30 minutos">
+          <span>19</span>
+          <span class="sep" aria-hidden="true"><span class="heart"></span><span class="heart"></span></span>
+          <span>30</span>
+        </div>
+        <h1>Role o coração.<br>Hoje a escalação é <span class="grifo">só nós dois</span>.</h1>
+        <p class="lead"><strong>Diovanna</strong>, você foi oficialmente convocada para a partida mais importante do ano: o nosso Dia dos Namorados. Estádio reservado, titular confirmada, e o resultado eu já sei de cor: <strong>nós ganhamos.</strong></p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="btnAceito">Aceito o convite →</button>
+          <a class="btn btn-ghost novo-tag" href="#historia">Nossa história</a>
+        </div>
+      </div>
+      <div class="pitch-card">
+        <div class="label">⚽ Escalação da noite</div>
+        <div class="pitch">
+          <div class="linha">
+            <div class="jogador">
+              <div class="camisa">10</div>
+              <div class="nome">Diovanna</div>
+              <div class="pos">Craque da partida</div>
+            </div>
+            <div class="jogador">
+              <div class="camisa">9</div>
+              <div class="nome">Davi</div>
+              <div class="pos">Apaixonado titular</div>
+            </div>
+          </div>
+          <div class="linha" style="margin-top:auto;">
+            <div class="jogador">
+              <div class="camisa" style="border-color:var(--pink);color:var(--pink);box-shadow:0 0 14px rgba(255,61,143,.4);">❤</div>
+              <div class="nome">Amor</div>
+              <div class="pos">Goleiro · não toma gol</div>
+            </div>
+          </div>
+        </div>
+        <div class="banco">
+          <div><span class="ic">🥩</span>Outback</div>
+          <div><span class="ic">🎁</span>Presente</div>
+          <div><span class="ic">🎵</span>Playlist</div>
+          <div><span class="ic">🌹</span>Romance</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ---------- SEÇÕES GERAIS ---------- */
+section{padding:60px 0;}
+.sec-title{
+  font-family:'Anton',sans-serif;font-size:clamp(30px,6vw,52px);
+  text-transform:uppercase;line-height:1.05;margin-bottom:10px;color:var(--cream);
+}
+.sec-sub{color:var(--muted);font-size:15px;max-width:560px;margin-bottom:34px;}
+
+/* ---------- ROTEIRO 01/02/03 ---------- */
+.steps{display:grid;grid-template-columns:1fr;gap:14px;}
+.step{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:12px;
+  padding:22px 20px;display:flex;gap:18px;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.step:hover{border-color:var(--pink);box-shadow:0 0 24px rgba(255,61,143,.18);transform:translateY(-3px);}
+.step .num{
+  font-family:'Anton',sans-serif;font-size:42px;color:var(--red);
+  text-shadow:0 0 14px rgba(232,51,79,.5);line-height:1;min-width:64px;
+}
+.step h3{font-family:'Anton',sans-serif;font-size:20px;letter-spacing:1px;text-transform:uppercase;color:var(--cream);margin-bottom:6px;}
+.step h3 .ic{margin-right:8px;}
+.step p{font-size:14px;color:var(--muted);}
+.step p strong{color:var(--gold);font-weight:700;}
+.step p em{color:var(--pink-soft);font-style:italic;}
+@media(min-width:880px){.steps{grid-template-columns:repeat(3,1fr);}.step{flex-direction:column;gap:10px;}}
+
+/* ---------- GOLDEN TICKET ---------- */
+.ticket-sec{padding:70px 0;}
+.ticket{
+  position:relative;max-width:720px;margin:0 auto;
+  background:linear-gradient(135deg,#2a1f08,#3a2c0c 45%,#2a1f08);
+  border:2px dashed var(--gold);border-radius:16px;
+  padding:40px 28px;text-align:center;
+  box-shadow:0 0 40px rgba(255,209,102,.25),inset 0 0 60px rgba(255,209,102,.06);
+}
+.ticket::before,.ticket::after{
+  content:'';position:absolute;top:50%;width:34px;height:34px;border-radius:50%;
+  background:var(--bg);border:2px dashed var(--gold);transform:translateY(-50%);
+}
+.ticket::before{left:-19px;border-left-color:transparent;}
+.ticket::after{right:-19px;border-right-color:transparent;}
+.ticket .mini{font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;font-weight:700;}
+.ticket h2{
+  font-family:'Anton',sans-serif;font-size:clamp(30px,7vw,56px);text-transform:uppercase;
+  color:var(--gold);line-height:1.05;margin:14px 0;
+  text-shadow:0 0 16px rgba(255,209,102,.55);
+}
+.ticket p{color:#e9d9a8;font-size:15px;max-width:520px;margin:0 auto 8px;}
+.ticket p strong{color:#fff;}
+.ticket .selo{
+  display:inline-block;margin-top:18px;border:2px solid var(--gold);border-radius:999px;
+  color:var(--gold);font-family:'Anton',sans-serif;letter-spacing:2px;font-size:13px;
+  padding:10px 22px;text-transform:uppercase;transform:rotate(-2deg);
+}
+
+/* ---------- TIMELINE ---------- */
+.timeline{position:relative;margin-top:10px;max-width:680px;}
+.timeline::before{
+  content:'';position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--pink),var(--gold));
+  box-shadow:0 0 10px rgba(255,61,143,.5);
+}
+.tl-item{position:relative;padding:0 0 34px 44px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-dot{
+  position:absolute;left:2px;top:4px;width:20px;height:20px;border-radius:50%;
+  background:var(--bg);border:3px solid var(--pink);
+  box-shadow:0 0 12px rgba(255,61,143,.7);
+}
+.tl-item.gold .tl-dot{border-color:var(--gold);box-shadow:0 0 14px rgba(255,209,102,.8);}
+.tl-data{font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1.5px;color:var(--pink);}
+.tl-item.gold .tl-data{color:var(--gold);}
+.tl-item h3{font-size:18px;font-weight:700;color:var(--cream);margin:2px 0 4px;}
+.tl-item p{font-size:14px;color:var(--muted);max-width:480px;}
+.tl-count{
+  display:inline-block;margin-top:8px;background:rgba(255,209,102,.12);
+  border:1px solid var(--gold);color:var(--gold);border-radius:6px;
+  font-family:'Anton',sans-serif;letter-spacing:1px;font-size:14px;padding:8px 14px;
+}
+
+/* ---------- MÚSICA ---------- */
+.music{
+  background:var(--bg-card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.music-inner{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;}
+.vinil{
+  width:110px;height:110px;border-radius:50%;
+  background:radial-gradient(circle,var(--pink) 0 14px,#0c0609 15px 100%);
+  border:3px solid var(--pink);
+  box-shadow:0 0 28px rgba(255,61,143,.5);
+  animation:spin 5s linear infinite;
+  position:relative;
+}
+.vinil::after{content:'';position:absolute;inset:18px;border-radius:50%;border:1px solid rgba(255,61,143,.35);}
+@keyframes spin{to{transform:rotate(360deg);}}
+.music .frase{
+  font-family:'Anton',sans-serif;font-size:clamp(24px,5.5vw,40px);
+  text-transform:uppercase;line-height:1.1;color:var(--cream);max-width:640px;
+}
+.music .frase span{color:var(--pink);text-shadow:0 0 16px rgba(255,61,143,.6);}
+.music .track{color:var(--muted);font-size:14px;}
+.btn-spotify{
+  background:#1db954;color:#06230f;font-weight:700;
+  box-shadow:0 0 22px rgba(29,185,84,.45);
+  font-family:'Anton',sans-serif;letter-spacing:1.5px;
+}
+.btn-spotify:hover{box-shadow:0 0 36px rgba(29,185,84,.7);transform:translateY(-2px);}
+
+/* ---------- DECLARAÇÃO ---------- */
+.declaracao{text-align:center;padding:90px 0;}
+.declaracao .coracao-big{
+  font-size:44px;display:inline-block;margin-bottom:18px;
+  animation:heartPulse 1.2s ease-in-out infinite;
+  filter:drop-shadow(0 0 14px rgba(255,61,143,.8));
+}
+.declaracao blockquote{
+  font-family:'Anton',sans-serif;font-size:clamp(26px,5.5vw,46px);
+  text-transform:uppercase;line-height:1.18;color:var(--cream);
+  max-width:880px;margin:0 auto;
+}
+.declaracao blockquote .pk{color:var(--pink);text-shadow:0 0 18px rgba(255,61,143,.6);}
+.declaracao blockquote .gd{color:var(--gold);text-shadow:0 0 18px rgba(255,209,102,.55);}
+.declaracao .assina{margin-top:26px;color:var(--muted);font-size:14px;letter-spacing:2px;text-transform:uppercase;}
+
+/* ---------- STATS / RODAPÉ ---------- */
+.stats{
+  border-top:1px solid var(--border);padding:34px 0 50px;
+}
+.stats-row{
+  display:flex;justify-content:center;gap:14px 38px;flex-wrap:wrap;text-align:center;
+}
+.stat .n{
+  font-family:'Anton',sans-serif;font-size:34px;color:var(--pink);
+  text-shadow:0 0 14px rgba(255,61,143,.55);
+}
+.stat.gold .n{color:var(--gold);text-shadow:0 0 14px rgba(255,209,102,.55);}
+.stat .l{font-size:12px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;}
+.foot-note{text-align:center;margin-top:30px;color:var(--muted);font-size:12.5px;}
+.foot-note a{color:var(--pink-soft);}
+
+/* ---------- MODAL ACEITE ---------- */
+.modal-bg{
+  position:fixed;inset:0;background:rgba(10,4,8,.88);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;z-index:50;padding:22px;
+}
+.modal-bg.on{display:flex;}
+.modal{
+  background:var(--bg-card);border:2px solid var(--pink);border-radius:18px;
+  max-width:460px;width:100%;padding:38px 28px;text-align:center;
+  box-shadow:0 0 60px rgba(255,61,143,.45);
+  animation:popIn .35s cubic-bezier(.2,1.4,.4,1);
+}
+@keyframes popIn{from{transform:scale(.7);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h2{font-family:'Anton',sans-serif;font-size:30px;text-transform:uppercase;color:var(--pink);text-shadow:0 0 14px rgba(255,61,143,.6);margin-bottom:12px;}
+.modal p{color:var(--muted);font-size:15px;margin-bottom:8px;}
+.modal p strong{color:var(--gold);}
+.modal .btn{margin-top:16px;}
+.heart-fall{
+  position:fixed;top:-40px;z-index:60;pointer-events:none;
+  animation-name:fall;animation-timing-function:linear;animation-fill-mode:forwards;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(340deg);opacity:.9;}}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+
+<section id="roteiro">
+  <div class="wrap">
+    <span class="eyebrow">Súmula da partida</span>
+    <h2 class="sec-title">O roteiro da noite</h2>
+    <p class="sec-sub">Três tempos. Zero chance de dar errado. Arbitragem por conta do cupido.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <div>
+          <h3><span class="ic">💄</span>Se arrume</h3>
+          <p>Capricha, amor. E não esquece de vestir <em>aquele vestido que eu amo</em>: <strong>o seu sorriso mais contagiante.</strong> Com ele, qualquer look vira gala.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <div>
+          <h3><span class="ic">🥩</span>Jante</h3>
+          <p>Mesa reservada no <strong>Outback Estação</strong>, às <strong>19:30</strong>. Cebola gigante, risadas garantidas e a melhor companhia do mundo (eu, claro... e você, mais ainda).</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <div>
+          <h3><span class="ic">🛍️</span>Escolha</h3>
+          <p>Depois do jantar, um passeio pelo shopping com uma <strong>missão especial</strong> só sua. Detalhes confidenciais logo abaixo. 👀</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ticket-sec">
+  <div class="wrap">
+    <div class="ticket">
+      <div class="mini">★ Missão da noite · vale-presente ilimitado ★</div>
+      <h2>Carta branca<br>no shopping</h2>
+      <p>Hoje a regra é simples: vamos passear pelo shopping e <strong>você escolhe o que quiser</strong>. O que você apontar... <strong>é seu.</strong></p>
+      <p>Sem limite de vitrine, sem "depois a gente vê". O presente de hoje é do seu jeito, escolhido por você, pago por mim, com o maior orgulho do mundo.</p>
+      <div class="selo">🎁 Resgate hoje · válido para 1 noiva incrível</div>
+    </div>
+  </div>
+</section>
+
+<section id="historia">
+  <div class="wrap">
+    <span class="eyebrow">Retrospectiva oficial</span>
+    <h2 class="sec-title">Nossa história</h2>
+    <p class="sec-sub">Todo grande campeonato tem seus jogos históricos. Estes são os nossos.</p>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-data">23 · 05 · 2023</div>
+        <h3>Primeiro encontro</h3>
+        <p>O pontapé inicial. O dia em que tudo começou — e eu nem imaginava que estava conhecendo a mulher da minha vida.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-data">20 · 08 · 2023</div>
+        <h3>Primeiro beijo</h3>
+        <p>O primeiro gol. Daqueles que a gente nunca esquece e fica repetindo o replay na cabeça.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-data">06 · 10 · 2023</div>
+        <h3>Começo do namoro</h3>
+        <p>Contrato assinado, coração titular. <span id="diasJuntosInline">980</span> dias depois, sigo escolhendo você todos os dias.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-data">19 · 06 · 2025</div>
+        <h3>Pedido de casamento</h3>
+        <p>O dia em que eu fiz a pergunta mais importante da minha vida — e você disse a palavra mais bonita que eu já ouvi.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-data">21 · 06 · 2025</div>
+        <h3>Noivado</h3>
+        <p>Aliança no dedo e a certeza de que o "pra sempre" já tinha data marcada.</p>
+      </div>
+      <div class="tl-item gold">
+        <div class="tl-dot"></div>
+        <div class="tl-data">05 · 09 · 2026</div>
+        <h3>O grande dia 💍</h3>
+        <p>A final do campeonato. O dia do nosso "sim" oficial.</p>
+        <div class="tl-count">⏳ Faltam <span id="diasCasamento">85</span> dias</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="music">
+  <div class="wrap music-inner">
+    <div class="vinil" aria-hidden="true"></div>
+    <span class="eyebrow">Trilha sonora oficial</span>
+    <div class="frase">"Que a nossa noite hoje<br>seja <span>nessa vibe</span>."</div>
+    <div class="track">🎵 Vestido no Chão (Ao Vivo) — Hugo &amp; Guilherme</div>
+    <a class="btn btn-spotify" href="https://open.spotify.com/track/75H7cVVa6oopPAubco4Iy0" target="_blank" rel="noopener">▶ Ouvir no Spotify</a>
+  </div>
+</section>
+
+<section class="declaracao">
+  <div class="wrap">
+    <span class="coracao-big">💖</span>
+    <blockquote>
+      Você é a <span class="pk">seleção dos meus sonhos</span>. De todas as escalações possíveis, eu escolheria você em todas — hoje, amanhã e no dia <span class="gd">05/09/2026</span>. Faltam <span class="gd"><span id="diasCasamento2">85</span> dias</span> pro nosso "sim" oficial, mas eu ganhei o campeonato no dia em que você disse <span class="pk">o primeiro</span>.
+    </blockquote>
+    <div class="assina">— Com todo o amor do mundo, Davi</div>
+  </div>
+</section>
+
+<footer class="stats">
+  <div class="wrap">
+    <div class="stats-row">
+      <div class="stat"><div class="n" id="statJuntos">980</div><div class="l">dias juntos</div></div>
+      <div class="stat"><div class="n" id="statEncontro">1.116</div><div class="l">dias desde o 1º encontro</div></div>
+      <div class="stat gold"><div class="n" id="statCasamento">85</div><div class="l">dias pro casamento</div></div>
+      <div class="stat"><div class="n">∞</div><div class="l">motivos pra te amar</div></div>
+    </div>
+    <p class="foot-note">Copa do Amor · Davi &amp; Diovanna · Cuiabá-MT · <a href="#" id="discorda">Discorda de alguma avaliação? Impossível. 💘</a></p>
+  </div>
+</footer>
+
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+  <div class="modal">
+    <h2 id="modalTitulo">Convite aceito! 🎉</h2>
+    <p>Convocação confirmada, craque. Te espero às <strong>19:30 no Outback Estação</strong>.</p>
+    <p>Leva o sorriso, que o resto da noite é por minha conta. Te amo! 💖</p>
+    <button class="btn btn-primary" id="modalFechar">Mal posso esperar →</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var DIA = 24*60*60*1000;
+  function diasEntre(a,b){return Math.floor((b-a)/DIA);}
+  var hoje = new Date(); hoje.setHours(0,0,0,0);
+  var namoro = new Date(2023,9,6);
+  var encontro = new Date(2023,4,23);
+  var casamento = new Date(2026,8,5);
+  var juntos = diasEntre(namoro,hoje);
+  var desdeEncontro = diasEntre(encontro,hoje);
+  var faltam = Math.max(0,diasEntre(hoje,casamento));
+  function fmt(n){return n.toLocaleString('pt-BR');}
+  function setText(id,v){var el=document.getElementById(id);if(el)el.textContent=v;}
+  setText('statJuntos',fmt(juntos));
+  setText('statEncontro',fmt(desdeEncontro));
+  setText('statCasamento',fmt(faltam));
+  setText('diasCasamento',fmt(faltam));
+  setText('diasCasamento2',fmt(faltam));
+  setText('diasJuntosInline',fmt(juntos));
+
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function chuvaDeCoracoes(){
+    if(reduz) return;
+    var emojis=['💖','💘','💕','❤️','💗'];
+    for(var i=0;i<46;i++){
+      (function(i){
+        setTimeout(function(){
+          var h=document.createElement('div');
+          h.className='heart-fall';
+          h.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+          h.style.left=(Math.random()*100)+'vw';
+          h.style.fontSize=(16+Math.random()*26)+'px';
+          h.style.animationDuration=(2.4+Math.random()*2.4)+'s';
+          document.body.appendChild(h);
+          setTimeout(function(){h.remove();},5200);
+        }, i*70);
+      })(i);
+    }
+  }
+  var btn=document.getElementById('btnAceito');
+  var modal=document.getElementById('modalBg');
+  btn.addEventListener('click',function(){
+    chuvaDeCoracoes();
+    setTimeout(function(){modal.classList.add('on');},700);
+  });
+  document.getElementById('modalFechar').addEventListener('click',function(){
+    modal.classList.remove('on');
+    document.getElementById('roteiro').scrollIntoView({behavior:reduz?'auto':'smooth'});
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('on');});
+  document.getElementById('discorda').addEventListener('click',function(e){
+    e.preventDefault();
+    chuvaDeCoracoes();
+  });
+})();
+</script>
+</body>
+</html>
